@@ -19,3 +19,10 @@ php artisan test
 php artisan migrate
 ```
 
+## مستندات طراحی
+
+- [برنامه پروژه](./docs/PROJECT_PLAN.md)
+- [نقشه صفحات و پنل‌ها](./docs/PAGE_MAP.md)
+- [نقش‌ها و دسترسی‌ها](./docs/ROLE_MATRIX.md)
+- [طرح دیتابیس](./docs/DATABASE_SCHEMA.md)
+
